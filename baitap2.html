@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính tuổi</title>
+</head>
+<body>
+<input type="number" id="allow">
+<button onclick="check()">Check</button>
+<p id="result"></p>
+<script>
+    function check() {
+        let age = document.getElementById("allow").value;
+        if (age < 15  ) {
+            document.getElementById("result").innerHTML = age + " Bạn chưa đủ điều kiện vào lớp 10";
+        } else {
+            document.getElementById("result").innerHTML = age + ' Bạn đã đủ điều kiện vào lớp 10 '
+        }
+    }
+
+
+</script>
+
+</body>
+</html>
